@@ -2,7 +2,7 @@
 
 | | |
 |:---|:---|
-| **Duxy**<br><br>**Building Python tools, AI projects, and fun web experiences.**<br><br>[GitHub](https://github.com/tsmp60) · [poftioa demo](https://poftioa.vercel.app/) | ![GitHub stats](https://github-stats-extended.vercel.app/api?username=tsmp60&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true&theme=default&bg_color=FFFFFF&title_color=1F2328&text_color=59636E&icon_color=0969DA&custom_title=GitHub%20Stats#gh-light-mode-only)![GitHub stats](https://github-stats-extended.vercel.app/api?username=tsmp60&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&custom_title=GitHub%20Stats#gh-dark-mode-only) |
+| **Duxy**<br><br>**Building Python tools, AI projects, and fun web experiences.**<br><br>[GitHub](https://github.com/tsmp60) · [poftioa demo](https://poftioa.vercel.app/) | ![GitHub stats](https://github-stats-extended.vercel.app/api?username=tsmp60&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&custom_title=GitHub%20Stats) |
 
 ## About Me
 
@@ -12,22 +12,18 @@ I'm Duxy. I like to experiment in Python, build and tune LLMs, and work on machi
 
 | **CONTRIBUTION STREAK** | **TOP LANGUAGES** |
 |:---:|:---:|
-| ![Contribution streak](https://streak-stats.demolab.com?user=tsmp60&hide_border=true&background=FFFFFF&ring=0969DA&fire=1F883D&currStreakLabel=59636E&sideLabels=59636E&currStreakNum=1F2328&sideNums=1F2328&dates=6E7781#gh-light-mode-only)![Contribution streak](https://streak-stats.demolab.com?user=tsmp60&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=8B949E&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681#gh-dark-mode-only) | ![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&layout=compact&langs_count=5&hide_border=true&theme=default&bg_color=FFFFFF&title_color=1F2328&text_color=59636E#gh-light-mode-only)![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&layout=compact&langs_count=5&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E#gh-dark-mode-only) |
+| ![Contribution streak](https://streak-stats.demolab.com?user=tsmp60&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=8B949E&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681) | ![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&layout=compact&langs_count=5&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E) |
 
 <p align="center">
-
-![Tech stack](https://skillicons.dev/icons?i=python,ts,react,js,git,linux&theme=light#gh-light-mode-only)![Tech stack](https://skillicons.dev/icons?i=python,ts,react,js,git,linux&theme=dark#gh-dark-mode-only)
-
-<sub>Python · TypeScript · React · Pygame · Pyodide · Pygbag · Machine Learning · Local LLMs</sub>
-
+  <img src="https://skillicons.dev/icons?i=python,ts,react,js,git,linux&theme=dark" alt="Python, TypeScript, React, JavaScript, Git and Linux icons">
 </p>
+
+<p align="center"><sub>Python · TypeScript · React · Pygame · Pyodide · Pygbag · Machine Learning · Local LLMs</sub></p>
 
 ## Contributions
 
 <p align="center">
-
-![GitHub contribution calendar](https://ghchart.rshah.org/3fb950/tsmp60)
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tsmp60&bg_color=0D1117&color=E6EDF3&line=3FB950&point=58A6FF&area=true&hide_border=true" alt="GitHub contribution activity graph">
 </p>
 
 ## Featured projects
@@ -48,10 +44,10 @@ I'm Duxy. I like to experiment in Python, build and tune LLMs, and work on machi
 
 ## Currently exploring
 
-| | |
-|:---|:---|
-| Local AI and language models | Machine-learning workflows |
-| Participating in coding competitions | Small desktop tools |
+- Local AI and language models
+- Machine-learning workflows
+- Participating in coding competitions
+- Small desktop tools
 
 ## Certificates
 
