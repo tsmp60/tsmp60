@@ -2,11 +2,8 @@
 
 <table>
   <tr>
-    <td width="18%" align="center" valign="middle">
-      <img src="https://github.com/tsmp60.png?size=240" width="116" alt="Duxy" />
-    </td>
-    <td width="44%" valign="middle">
-      <h2>Duxy</h2>
+    <td width="58%" valign="middle">
+      <h1>Duxy</h1>
       <p><strong>Building Python tools, AI projects, and fun web experiences.</strong></p>
       <p>
         <a href="https://github.com/tsmp60">GitHub</a>
@@ -14,49 +11,63 @@
         <a href="https://poftioa.vercel.app/">poftioa demo</a>
       </p>
     </td>
-    <td width="38%" valign="middle">
+    <td width="42%" valign="middle">
       <img
-        src="https://github-stats-extended.vercel.app/api?username=tsmp60&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=8B949E&amp;icon_color=58A6FF&amp;custom_title=GitHub%20Stats"
+        src="https://github-stats-extended.vercel.app/api?username=tsmp60&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=default&amp;bg_color=FFFFFF&amp;title_color=1F2328&amp;text_color=59636E&amp;icon_color=0969DA&amp;custom_title=GitHub%20Stats#gh-light-mode-only"
         width="100%"
-        alt="GitHub statistics"
+        alt="GitHub statistics (light mode)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=tsmp60&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=8B949E&amp;icon_color=58A6FF&amp;custom_title=GitHub%20Stats#gh-dark-mode-only"
+        width="100%"
+        alt="GitHub statistics (dark mode)"
       />
     </td>
   </tr>
-  <tr>
-    <td colspan="3" valign="top">
-      <h3>About Me</h3>
-      <p>I'm Duxy. I like to experiment in Python, build and tune LLMs, and work on machine learning. Most of my work is built with Python, and I enjoy making lightweight software.</p>
-    </td>
-  </tr>
 </table>
+
+## About Me
+
+I'm Duxy. I like to experiment in Python, build and tune LLMs, and work on machine learning. Most of my work is built with Python, and I enjoy making lightweight software.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <p><sub>CONTRIBUTION STREAK</sub></p>
       <img
-        src="https://streak-stats.demolab.com?user=tsmp60&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=3FB950&amp;currStreakLabel=8B949E&amp;sideLabels=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;dates=6E7681"
+        src="https://streak-stats.demolab.com?user=tsmp60&amp;hide_border=true&amp;background=FFFFFF&amp;ring=0969DA&amp;fire=1F883D&amp;currStreakLabel=59636E&amp;sideLabels=59636E&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;dates=6E7781#gh-light-mode-only"
         width="100%"
-        alt="GitHub contribution streak"
+        alt="GitHub contribution streak (light mode)"
+      />
+      <img
+        src="https://streak-stats.demolab.com?user=tsmp60&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=3FB950&amp;currStreakLabel=8B949E&amp;sideLabels=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;dates=6E7681#gh-dark-mode-only"
+        width="100%"
+        alt="GitHub contribution streak (dark mode)"
       />
     </td>
     <td width="50%" valign="top">
       <p><sub>TOP LANGUAGES</sub></p>
       <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=8B949E"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;theme=default&amp;bg_color=FFFFFF&amp;title_color=1F2328&amp;text_color=59636E#gh-light-mode-only"
         width="100%"
-        alt="Most-used programming languages"
+        alt="Most-used programming languages (light mode)"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=tsmp60&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;theme=github_dark&amp;bg_color=0D1117&amp;title_color=E6EDF3&amp;text_color=8B949E#gh-dark-mode-only"
+        width="100%"
+        alt="Most-used programming languages (dark mode)"
       />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,js,git,linux&amp;theme=dark" height="44" alt="Python, TypeScript, React, JavaScript, Git, and Linux" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,js,git,linux&amp;theme=light#gh-light-mode-only" height="44" alt="Python, TypeScript, React, JavaScript, Git, and Linux (light mode)" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,js,git,linux&amp;theme=dark#gh-dark-mode-only" height="44" alt="Python, TypeScript, React, JavaScript, Git, and Linux (dark mode)" />
 </p>
 <p align="center"><sub>Python · TypeScript · React · Pygame · Pyodide · Pygbag · Machine Learning · Local LLMs</sub></p>
 
-<h3>Contributions</h3>
+## Contributions
 
 <p align="center">
   <img src="https://ghchart.rshah.org/3fb950/tsmp60" width="100%" alt="GitHub contribution calendar" />
@@ -123,52 +134,52 @@
 - Participating in coding competitions
 - Small desktop tools
 
-<details>
-  <summary>Certificates</summary>
-  <br />
-  <table>
-    <tr>
-      <td align="center">
-        <a href="assets/image/google-ai-powered-shopping-ads.png">
-          <img src="assets/image/google-ai-powered-shopping-ads.png" width="220" alt="Google AI-Powered Shopping Ads certificate" />
-        </a><br />
-        <sub>Google AI-Powered Shopping Ads</sub>
-      </td>
-      <td align="center">
-        <a href="assets/image/google-campaign-manager-360.png">
-          <img src="assets/image/google-campaign-manager-360.png" width="220" alt="Google Campaign Manager 360 certificate" />
-        </a><br />
-        <sub>Google Campaign Manager 360</sub>
-      </td>
-      <td align="center">
-        <a href="assets/image/google-ads-apps-certification.png">
-          <img src="assets/image/google-ads-apps-certification.png" width="220" alt="Google Ads Apps certificate" />
-        </a><br />
-        <sub>Google Ads Apps</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="assets/image/hackerrank-python-basic.png">
-          <img src="assets/image/hackerrank-python-basic.png" width="220" alt="HackerRank Python Basic certificate" />
-        </a><br />
-        <sub>HackerRank Python (Basic)</sub>
-      </td>
-      <td align="center">
-        <a href="assets/image/claude-academy-human-agent-teams.png">
-          <img src="assets/image/claude-academy-human-agent-teams.png" width="220" alt="Claude Academy Human-Agent Teams certificate" />
-        </a><br />
-        <sub>Claude Academy — Human-Agent Teams</sub>
-      </td>
-      <td align="center">
-        <a href="assets/image/claude-academy-mcp-advanced-topics.png">
-          <img src="assets/image/claude-academy-mcp-advanced-topics.png" width="220" alt="Claude Academy MCP Advanced Topics certificate" />
-        </a><br />
-        <sub>Claude Academy — MCP Advanced Topics</sub>
-      </td>
-    </tr>
-  </table>
-</details>
+---
+
+## Certificates
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/image/google-ai-powered-shopping-ads.png">
+        <img src="assets/image/google-ai-powered-shopping-ads.png" width="220" alt="Google AI-Powered Shopping Ads certificate" />
+      </a><br />
+      <sub>Google AI-Powered Shopping Ads</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/image/google-campaign-manager-360.png">
+        <img src="assets/image/google-campaign-manager-360.png" width="220" alt="Google Campaign Manager 360 certificate" />
+      </a><br />
+      <sub>Google Campaign Manager 360</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/image/google-ads-apps-certification.png">
+        <img src="assets/image/google-ads-apps-certification.png" width="220" alt="Google Ads Apps certificate" />
+      </a><br />
+      <sub>Google Ads Apps</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="assets/image/hackerrank-python-basic.png">
+        <img src="assets/image/hackerrank-python-basic.png" width="220" alt="HackerRank Python Basic certificate" />
+      </a><br />
+      <sub>HackerRank Python (Basic)</sub>
+    </td>
+    <td align="center">
+      <a href="assets/image/claude-academy-human-agent-teams.png">
+        <img src="assets/image/claude-academy-human-agent-teams.png" width="220" alt="Claude Academy Human-Agent Teams certificate" />
+      </a><br />
+      <sub>Claude Academy — Human-Agent Teams</sub>
+    </td>
+    <td align="center">
+      <a href="assets/image/claude-academy-mcp-advanced-topics.png">
+        <img src="assets/image/claude-academy-mcp-advanced-topics.png" width="220" alt="Claude Academy MCP Advanced Topics certificate" />
+      </a><br />
+      <sub>Claude Academy — MCP Advanced Topics</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
