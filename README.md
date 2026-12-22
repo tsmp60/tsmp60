@@ -2,7 +2,7 @@
 
 | | |
 |:---|:---|
-| **Duxy**<br><br>**Building Python tools, AI projects, and fun web experiences.**<br><br>[GitHub](https://github.com/tsmp60) · [poftioa demo](https://poftioa.vercel.app/) | ![GitHub stats](https://github-stats-extended.vercel.app/api?username=tsmp60&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&custom_title=GitHub%20Stats) |
+| **Duxy**<br><br>**Building Python tools, AI projects, and fun web experiences.**<br><br>[Insta](https://www.instagram.com/tsmp60) · [poftioa demo](https://poftioa.vercel.app/) | ![GitHub stats](https://github-stats-extended.vercel.app/api?username=tsmp60&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true&theme=github_dark&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&custom_title=GitHub%20Stats) |
 
 ## About Me
 
