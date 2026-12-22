@@ -23,7 +23,7 @@ I'm Duxy. I like to experiment in Python, build and tune LLMs, and work on machi
 ## Contributions
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tsmp60&bg_color=0D1117&color=E6EDF3&line=3FB950&point=58A6FF&area=true&hide_border=true" alt="GitHub contribution activity graph">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tsmp60&bg_color=0D1117&color=E6EDF3&line=3FB950&point=58A6FF&area=true&hide_border=true" alt="GitHub contribution activity graph">
 </p>
 
 ## Featured projects
